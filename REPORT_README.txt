@@ -1,0 +1,1 @@
+The analytical report is at the root of the delivered ZIP as Analytical_Report.pdf. Browser test observations and self-taken screenshots remain pending and must be completed by the student. Automated Chromium was blocked by the runtime; Firefox unavailable.

@@ -1,0 +1,52 @@
+[
+  {
+    "page": "index",
+    "device": "desktop",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/index.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "about",
+    "device": "desktop",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/about.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/about.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "skills",
+    "device": "desktop",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/skills.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/skills.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "projects",
+    "device": "desktop",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/projects.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/projects.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "contact",
+    "device": "desktop",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/contact.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/contact.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "index",
+    "device": "mobile",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/index.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "about",
+    "device": "mobile",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/about.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/about.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "skills",
+    "device": "mobile",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/skills.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/skills.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "projects",
+    "device": "mobile",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/projects.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/projects.html\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "page": "contact",
+    "device": "mobile",
+    "test_error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8877/contact.html\nCall log:\n  - navigating to \"http://127.0.0.1:8877/contact.html\", waiting until \"domcontentloaded\"\n"
+  }
+]
